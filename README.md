@@ -1,2 +1,3 @@
 # Sem-4-2nd-year-BCA-
-Hey , Here I Will Store My All Data Related to BCA Sem-4 Sayllbus related coding's
+
+This repository contains coding projects and other study materials related to the BCA Semester 4 syllabus.
